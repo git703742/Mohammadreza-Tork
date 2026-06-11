@@ -1,0 +1,3184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohammadreza Tork portfolio for digital illustration, concept art, digital painting, traditional art, and 3D visualization." />
+  <meta name="theme-color" content="#101310" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mohammadreza Tork - Digital Art Portfolio" />
+  <meta property="og:description" content="Selected artwork, services, commissions, and contact details for Mohammadreza Tork." />
+  <meta property="og:image" content="" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Mohammadreza Tork - Digital Art Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohammadreza Tork",
+    "jobTitle": "Digital Artist and Visual Designer",
+    "url": "",
+    "sameAs": []
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101310;
+      --bg-soft: #141814;
+      --surface: #1a201b;
+      --surface-2: #232920;
+      --surface-3: #2a3028;
+      --line: rgba(236, 240, 231, 0.1);
+      --line-strong: rgba(236, 240, 231, 0.2);
+      --text: #f2f3ed;
+      --muted: #adb5a6;
+      --quiet: #747d70;
+      --accent: #8fd5b6;
+      --accent-2: #e8b86d;
+      --accent-3: #8ab7e8;
+      --danger: #ef8d8d;
+      --success: #83d99a;
+      --shadow: 0 22px 70px rgba(0, 0, 0, 0.35);
+      --radius: 8px;
+      --radius-sm: 6px;
+      --content: 1180px;
+      --font-display: "Cormorant Garamond", Georgia, serif;
+      --font-body: "Inter", Arial, sans-serif;
+      --font-mono: "Space Mono", Consolas, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(143, 213, 182, 0.12), transparent 28rem),
+        radial-gradient(circle at 92% 18%, rgba(232, 184, 109, 0.1), transparent 25rem),
+        linear-gradient(180deg, #101310 0%, #11150f 46%, #0e120f 100%);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.no-scroll {
+      overflow: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      pointer-events: none;
+      opacity: 0.22;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
+    }
+
+    img,
+    canvas,
+    video {
+      display: block;
+      max-width: 100%;
+    }
+
+    img {
+      -webkit-user-drag: none;
+      user-select: none;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button,
+    input,
+    textarea,
+    select {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    ::selection {
+      background: rgba(143, 213, 182, 0.35);
+      color: var(--text);
+    }
+
+    .skip-link {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      z-index: 10002;
+      transform: translateY(-150%);
+      background: var(--accent);
+      color: #11150f;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .shell {
+      width: min(var(--content), calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(236, 240, 231, 0.08);
+      background: rgba(16, 19, 16, 0.8);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      width: min(1320px, calc(100% - 36px));
+      height: 72px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, rgba(143, 213, 182, 0.18), rgba(232, 184, 109, 0.12));
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0;
+      flex: 0 0 auto;
+    }
+
+    .brand-text {
+      display: grid;
+      line-height: 1.1;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      letter-spacing: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-role {
+      color: var(--quiet);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: color 160ms ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .availability-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 38px;
+      padding: 0 13px;
+      border: 1px solid rgba(143, 213, 182, 0.2);
+      border-radius: 999px;
+      color: var(--muted);
+      background: rgba(143, 213, 182, 0.06);
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .availability-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 0 4px rgba(131, 217, 154, 0.12);
+    }
+
+    .btn,
+    .icon-btn {
+      border: 1px solid transparent;
+      border-radius: var(--radius);
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 800;
+      letter-spacing: 0;
+      text-decoration: none;
+      transition: transform 160ms ease, border-color 160ms ease, background 160ms ease, color 160ms ease;
+    }
+
+    .btn {
+      padding: 0 18px;
+      white-space: nowrap;
+    }
+
+    .btn:hover,
+    .icon-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      color: #101310;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    }
+
+    .btn-secondary {
+      color: var(--text);
+      background: rgba(236, 240, 231, 0.06);
+      border-color: var(--line-strong);
+    }
+
+    .btn-quiet {
+      color: var(--muted);
+      background: transparent;
+      border-color: var(--line);
+    }
+
+    .btn-danger {
+      color: var(--danger);
+      background: rgba(239, 141, 141, 0.08);
+      border-color: rgba(239, 141, 141, 0.28);
+    }
+
+    .icon-btn {
+      width: 42px;
+      padding: 0;
+      color: var(--text);
+      background: rgba(236, 240, 231, 0.05);
+      border-color: var(--line);
+    }
+
+    .mobile-toggle {
+      display: none;
+    }
+
+    .mobile-drawer {
+      position: fixed;
+      inset: 72px 0 auto 0;
+      z-index: 999;
+      display: none;
+      border-bottom: 1px solid var(--line);
+      background: rgba(16, 19, 16, 0.96);
+      backdrop-filter: blur(18px);
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer .shell {
+      padding: 18px 0 26px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .mobile-drawer a {
+      padding: 13px 0;
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line);
+      font-weight: 800;
+    }
+
+    main {
+      min-height: 100vh;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 96vh;
+      display: grid;
+      align-items: center;
+      overflow: hidden;
+      padding: 110px 0 56px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    #hero-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.74;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 42%;
+      background: linear-gradient(180deg, transparent, rgba(16, 19, 16, 0.95));
+      pointer-events: none;
+    }
+
+    .hero-layout {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) 360px;
+      gap: 52px;
+      align-items: end;
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    .hero h1 {
+      margin-bottom: 24px;
+      max-width: 780px;
+      font-family: var(--font-display);
+      font-size: clamp(56px, 9vw, 118px);
+      font-weight: 600;
+      line-height: 0.9;
+      letter-spacing: 0;
+    }
+
+    .hero h1 span {
+      display: block;
+      color: var(--accent-2);
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .hero-lead {
+      max-width: 620px;
+      margin-bottom: 34px;
+      color: var(--muted);
+      font-size: clamp(16px, 2vw, 20px);
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-panel {
+      align-self: stretch;
+      display: grid;
+      align-content: end;
+      gap: 12px;
+    }
+
+    .metric-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .metric {
+      padding: 17px 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(26, 32, 27, 0.76);
+      backdrop-filter: blur(12px);
+    }
+
+    .metric strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 34px;
+      line-height: 1;
+      color: var(--text);
+    }
+
+    .metric span {
+      color: var(--quiet);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .section {
+      padding: 96px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-muted {
+      background: rgba(236, 240, 231, 0.025);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(280px, 0.7fr);
+      gap: 36px;
+      align-items: end;
+      margin-bottom: 34px;
+    }
+
+    .section-title {
+      margin-bottom: 0;
+      font-family: var(--font-display);
+      font-size: clamp(36px, 5vw, 68px);
+      font-weight: 600;
+      line-height: 0.98;
+      letter-spacing: 0;
+    }
+
+    .section-title em {
+      color: var(--accent-2);
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .section-copy {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 24px;
+    }
+
+    .filter-btn {
+      min-height: 38px;
+      padding: 0 13px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      color: var(--muted);
+      background: rgba(236, 240, 231, 0.03);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      color: #101310;
+      border-color: transparent;
+      background: var(--accent);
+    }
+
+    .filter-count {
+      margin-left: 6px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .work-card {
+      grid-column: span 4;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+    }
+
+    .work-card:hover,
+    .work-card:focus-within {
+      border-color: rgba(143, 213, 182, 0.38);
+      box-shadow: var(--shadow);
+      transform: translateY(-3px);
+    }
+
+    .work-button {
+      width: 100%;
+      padding: 0;
+      border: 0;
+      color: inherit;
+      background: transparent;
+      text-align: left;
+    }
+
+    .work-media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, rgba(143, 213, 182, 0.15), transparent 40%),
+        linear-gradient(315deg, rgba(232, 184, 109, 0.14), transparent 45%),
+        var(--surface-2);
+    }
+
+    .work-media[data-ratio="1/1"] {
+      aspect-ratio: 1 / 1;
+    }
+
+    .work-media[data-ratio="4/5"] {
+      aspect-ratio: 4 / 5;
+    }
+
+    .work-media[data-ratio="16/9"] {
+      aspect-ratio: 16 / 9;
+    }
+
+    .work-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 260ms ease;
+    }
+
+    .work-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .slot-placeholder {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .slot-placeholder strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text);
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    .slot-placeholder span {
+      display: block;
+      color: var(--quiet);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .work-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 5px 9px;
+      border: 1px solid rgba(236, 240, 231, 0.18);
+      border-radius: var(--radius-sm);
+      color: var(--text);
+      background: rgba(16, 19, 16, 0.72);
+      backdrop-filter: blur(10px);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+
+    .work-body {
+      padding: 18px;
+    }
+
+    .work-title {
+      margin: 0 0 7px;
+      color: var(--text);
+      font-family: var(--font-display);
+      font-size: 25px;
+      line-height: 1.05;
+    }
+
+    .work-desc {
+      margin: 0 0 16px;
+      min-height: 44px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    .work-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--quiet);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+    }
+
+    .about-grid,
+    .contact-grid,
+    .hire-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.86fr) minmax(0, 1fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    .profile-frame {
+      position: sticky;
+      top: 96px;
+    }
+
+    .profile-image {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      aspect-ratio: 4 / 5;
+      background:
+        linear-gradient(145deg, rgba(143, 213, 182, 0.14), transparent 46%),
+        linear-gradient(315deg, rgba(138, 183, 232, 0.12), transparent 46%),
+        var(--surface);
+    }
+
+    .profile-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .profile-empty {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 34px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .profile-empty strong {
+      display: block;
+      color: var(--text);
+      font-family: var(--font-display);
+      font-size: 30px;
+      line-height: 1.05;
+    }
+
+    .bio {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.85;
+      white-space: pre-line;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 24px;
+    }
+
+    .skill {
+      padding: 7px 11px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      color: var(--muted);
+      background: rgba(236, 240, 231, 0.03);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .service-grid,
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .service-card,
+    .process-step,
+    .faq-item,
+    .admin-card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(26, 32, 27, 0.8);
+    }
+
+    .service-card,
+    .process-step {
+      padding: 24px;
+    }
+
+    .service-kicker,
+    .step-number {
+      color: var(--accent-2);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .service-card h3,
+    .process-step h3 {
+      margin: 14px 0 10px;
+      font-family: var(--font-display);
+      font-size: 27px;
+      line-height: 1.05;
+    }
+
+    .service-card p,
+    .process-step p {
+      margin-bottom: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .price {
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .form-panel {
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(26, 32, 27, 0.9);
+    }
+
+    .field-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field {
+      display: grid;
+      gap: 7px;
+      margin-bottom: 15px;
+    }
+
+    .field label {
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      min-height: 44px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      color: var(--text);
+      background: rgba(16, 19, 16, 0.78);
+      padding: 11px 12px;
+      outline: none;
+      transition: border-color 160ms ease, box-shadow 160ms ease;
+    }
+
+    .field textarea {
+      min-height: 126px;
+      resize: vertical;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus,
+    .filter-btn:focus-visible,
+    .btn:focus-visible,
+    .icon-btn:focus-visible,
+    .work-button:focus-visible,
+    .admin-tab:focus-visible {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(143, 213, 182, 0.16);
+      outline: none;
+    }
+
+    .form-note {
+      color: var(--quiet);
+      font-size: 12px;
+    }
+
+    .contact-methods {
+      display: grid;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .contact-method {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .social-link {
+      min-height: 40px;
+      padding: 0 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      color: var(--muted);
+      background: rgba(236, 240, 231, 0.03);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .faq-item {
+      padding: 18px 20px;
+    }
+
+    .faq-item h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+
+    .faq-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .site-footer {
+      padding: 28px 0 42px;
+      color: var(--quiet);
+      background: #0d100d;
+    }
+
+    .footer-layout {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .footer-copy {
+      font-size: 12px;
+    }
+
+    .utility-stack {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 995;
+      display: grid;
+      gap: 10px;
+    }
+
+    .chat-window {
+      position: fixed;
+      right: 22px;
+      bottom: 80px;
+      z-index: 996;
+      width: min(380px, calc(100vw - 28px));
+      height: min(560px, calc(100vh - 112px));
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      overflow: hidden;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      transform-origin: bottom right;
+      transition: opacity 180ms ease, transform 180ms ease;
+    }
+
+    .chat-window.hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px) scale(0.98);
+    }
+
+    .chat-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .chat-head strong {
+      display: block;
+    }
+
+    .chat-head span {
+      color: var(--accent);
+      font-size: 12px;
+    }
+
+    .chat-messages {
+      overflow: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .message {
+      max-width: 88%;
+      padding: 10px 12px;
+      border-radius: var(--radius);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .message.bot {
+      align-self: flex-start;
+      background: rgba(236, 240, 231, 0.06);
+      border: 1px solid var(--line);
+    }
+
+    .message.user {
+      align-self: flex-end;
+      color: #101310;
+      background: var(--accent);
+    }
+
+    .chat-form {
+      display: flex;
+      gap: 8px;
+      padding: 13px;
+      border-top: 1px solid var(--line);
+    }
+
+    .chat-form input {
+      min-width: 0;
+      flex: 1;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      color: var(--text);
+      background: rgba(16, 19, 16, 0.8);
+      padding: 10px 11px;
+      outline: none;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: none;
+      padding: 76px 24px 36px;
+      background: rgba(5, 7, 5, 0.9);
+      backdrop-filter: blur(12px);
+    }
+
+    .lightbox.visible {
+      display: grid;
+      place-items: center;
+    }
+
+    .lightbox-stage {
+      width: min(1040px, 100%);
+      display: grid;
+      gap: 16px;
+    }
+
+    .lightbox-media {
+      position: relative;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      min-height: 46vh;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #080a08;
+    }
+
+    .lightbox-media img {
+      max-height: 74vh;
+      object-fit: contain;
+    }
+
+    .watermark {
+      position: absolute;
+      inset: auto 12px 12px auto;
+      padding: 5px 8px;
+      border: 1px solid rgba(236, 240, 231, 0.14);
+      border-radius: var(--radius-sm);
+      color: rgba(242, 243, 237, 0.5);
+      background: rgba(0, 0, 0, 0.3);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+
+    .lightbox-info {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .lightbox-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 30px;
+      line-height: 1.05;
+    }
+
+    .lightbox-meta {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .lightbox-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .toast {
+      position: fixed;
+      top: 92px;
+      right: 20px;
+      z-index: 10003;
+      width: min(360px, calc(100vw - 40px));
+      padding: 13px 15px;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      color: var(--text);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      transform: translateX(125%);
+      transition: transform 220ms ease;
+    }
+
+    .toast.show {
+      transform: translateX(0);
+    }
+
+    .toast.success {
+      border-color: rgba(131, 217, 154, 0.4);
+    }
+
+    .toast.error {
+      border-color: rgba(239, 141, 141, 0.45);
+    }
+
+    .admin-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 10001;
+      display: none;
+      padding: 22px;
+      background: rgba(4, 5, 4, 0.84);
+      backdrop-filter: blur(14px);
+    }
+
+    .admin-overlay.visible {
+      display: grid;
+      place-items: center;
+    }
+
+    .admin-login {
+      width: min(420px, 100%);
+      padding: 28px;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .admin-panel {
+      width: min(1120px, 100%);
+      height: min(860px, calc(100vh - 44px));
+      display: none;
+      grid-template-rows: auto auto 1fr;
+      overflow: hidden;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      background: var(--bg-soft);
+      box-shadow: var(--shadow);
+    }
+
+    .admin-panel.active {
+      display: grid;
+    }
+
+    .admin-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .admin-top h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 28px;
+      line-height: 1;
+    }
+
+    .admin-tabs {
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+      border-bottom: 1px solid var(--line);
+      background: rgba(236, 240, 231, 0.02);
+    }
+
+    .admin-tab {
+      min-height: 48px;
+      padding: 0 16px;
+      border: 0;
+      border-right: 1px solid var(--line);
+      color: var(--muted);
+      background: transparent;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .admin-tab.active {
+      color: #101310;
+      background: var(--accent);
+    }
+
+    .admin-body {
+      overflow: auto;
+      padding: 20px;
+    }
+
+    .admin-pane {
+      display: none;
+    }
+
+    .admin-pane.active {
+      display: block;
+    }
+
+    .admin-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .admin-card {
+      padding: 18px;
+    }
+
+    .admin-card h3 {
+      margin: 0 0 12px;
+      font-size: 18px;
+    }
+
+    .table-wrap {
+      overflow: auto;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 720px;
+    }
+
+    th,
+    td {
+      padding: 12px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--quiet);
+      background: rgba(236, 240, 231, 0.03);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    td {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      min-height: 24px;
+      padding: 0 8px;
+      border-radius: 999px;
+      background: rgba(236, 240, 231, 0.06);
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .status.published,
+    .status.new {
+      color: var(--success);
+      background: rgba(131, 217, 154, 0.1);
+    }
+
+    .status.draft {
+      color: var(--accent-2);
+      background: rgba(232, 184, 109, 0.1);
+    }
+
+    .upload-zone {
+      min-height: 172px;
+      display: grid;
+      place-items: center;
+      padding: 22px;
+      border: 1px dashed rgba(143, 213, 182, 0.42);
+      border-radius: var(--radius);
+      color: var(--muted);
+      background: rgba(143, 213, 182, 0.04);
+      text-align: center;
+    }
+
+    .upload-zone.drag {
+      border-color: var(--accent);
+      background: rgba(143, 213, 182, 0.1);
+    }
+
+    .preview-frame {
+      display: none;
+      overflow: hidden;
+      margin-bottom: 15px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #070807;
+    }
+
+    .preview-frame.visible {
+      display: block;
+    }
+
+    .preview-frame img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: contain;
+    }
+
+    .meter {
+      height: 10px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(16, 19, 16, 0.8);
+    }
+
+    .meter-fill {
+      width: 0;
+      height: 100%;
+      background: var(--accent);
+      transition: width 180ms ease, background 180ms ease;
+    }
+
+    .meter-fill.warn {
+      background: var(--danger);
+    }
+
+    .diagnostics {
+      min-height: 220px;
+      white-space: pre-wrap;
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      background: rgba(16, 19, 16, 0.9);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px;
+    }
+
+    .hidden-file {
+      display: none;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (max-width: 980px) {
+      .nav-links,
+      .availability-pill,
+      .nav-actions .btn-primary {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: inline-flex;
+      }
+
+      .hero-layout,
+      .section-head,
+      .about-grid,
+      .contact-grid,
+      .hire-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-panel {
+        max-width: 520px;
+      }
+
+      .work-card {
+        grid-column: span 6;
+      }
+
+      .service-grid,
+      .process-grid,
+      .admin-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-frame {
+        position: static;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .shell {
+        width: min(100% - 28px, var(--content));
+      }
+
+      .nav {
+        width: calc(100% - 24px);
+        height: 66px;
+      }
+
+      .mobile-drawer {
+        inset-block-start: 66px;
+      }
+
+      .brand-role {
+        display: none;
+      }
+
+      .hero {
+        min-height: 92vh;
+        padding-top: 96px;
+      }
+
+      .hero h1 {
+        font-size: clamp(48px, 18vw, 74px);
+      }
+
+      .hero-actions,
+      .footer-layout,
+      .lightbox-info {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .field-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .work-card {
+        grid-column: span 12;
+      }
+
+      .section {
+        padding: 70px 0;
+      }
+
+      .form-panel {
+        padding: 20px;
+      }
+
+      .utility-stack {
+        right: 14px;
+        bottom: 14px;
+      }
+
+      .chat-window {
+        right: 14px;
+        bottom: 72px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" aria-label="Main navigation">
+    <nav class="nav">
+      <a class="brand" href="#hero" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">MT</span>
+        <span class="brand-text">
+          <span class="brand-name" data-bind="artistName">MOHAMMADREZA TORK</span>
+          <span class="brand-role">Digital art portfolio</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#portfolio">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <span class="availability-pill"><span class="availability-dot" aria-hidden="true"></span><span data-bind="availabilityText">2 open slots</span></span>
+        <button class="btn btn-secondary" type="button" data-action="toggle-chat">Chat</button>
+        <a class="btn btn-primary" href="#hire">Start project</a>
+        <button class="icon-btn mobile-toggle" type="button" data-action="toggle-mobile" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+      </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="shell">
+        <a href="#portfolio">Work</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+        <a href="#hire">Start project</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="shell hero-layout">
+        <div>
+          <p class="eyebrow" data-bind="tagline">Digital Artist / Visual Designer / Illustrator</p>
+          <h1><span data-bind="heroAccent">Mohammadreza</span> Tork</h1>
+          <p class="hero-lead" data-bind="heroLead">Portfolio, commission desk, image storage, and admin tools in one refined single-page site.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#portfolio">View work</a>
+            <a class="btn btn-secondary" href="#hire">Book a commission</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Portfolio summary">
+          <div class="metric-list">
+            <div class="metric">
+              <strong id="metric-projects">0</strong>
+              <span>Published works</span>
+            </div>
+            <div class="metric">
+              <strong data-bind="availableSlots">2</strong>
+              <span>Open commission slots</span>
+            </div>
+            <div class="metric">
+              <strong data-bind="responseTime">24-48h</strong>
+              <span>Typical reply time</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title">Creative <em>portfolio</em></h2>
+          </div>
+          <p class="section-copy">Upload finished artwork or keep empty image slots ready for future pieces. Everything is stored locally in this browser under the Mohammadreza data namespace.</p>
+        </div>
+
+        <div class="filters" id="filters" aria-label="Portfolio filters"></div>
+        <div class="portfolio-grid" id="portfolio-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="about">
+      <div class="shell about-grid">
+        <div class="profile-frame">
+          <div class="profile-image">
+            <img id="profile-image" alt="Mohammadreza Tork profile" hidden />
+            <div class="profile-empty" id="profile-empty">
+              <div>
+                <strong>Artist photo slot</strong>
+                <span>Upload from Admin / Branding</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 class="section-title">Visual stories with <em>craft</em> and clarity</h2>
+          <p class="bio" id="bio-text"></p>
+          <div class="skills" aria-label="Skills">
+            <span class="skill">2D Illustration</span>
+            <span class="skill">Concept Art</span>
+            <span class="skill">Digital Painting</span>
+            <span class="skill">Character Design</span>
+            <span class="skill">Environment Art</span>
+            <span class="skill">Traditional Drawing</span>
+            <span class="skill">3D Visualization</span>
+            <span class="skill">Photoshop</span>
+            <span class="skill">Procreate</span>
+            <span class="skill">Blender</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Services</p>
+            <h2 class="section-title">Professional <em>art services</em></h2>
+          </div>
+          <p class="section-copy">Clear packages help visitors understand what they can commission before opening the form.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-kicker">01 / Illustration</span>
+            <h3>Digital Illustration</h3>
+            <p>Detailed artwork for editorial, publishing, personal commissions, covers, and social campaigns.</p>
+            <span class="price">Starting from $150</span>
+          </article>
+          <article class="service-card">
+            <span class="service-kicker">02 / Concept</span>
+            <h3>Concept Art</h3>
+            <p>Character sheets, creature ideation, props, key art, and environment exploration for creative teams.</p>
+            <span class="price">Starting from $200</span>
+          </article>
+          <article class="service-card">
+            <span class="service-kicker">03 / Painting</span>
+            <h3>Digital Painting</h3>
+            <p>Portraits, scenes, and atmospheric art with a painterly finish and file delivery ready for print or web.</p>
+            <span class="price">Starting from $180</span>
+          </article>
+          <article class="service-card">
+            <span class="service-kicker">04 / Traditional</span>
+            <h3>Traditional Art</h3>
+            <p>Pencil, ink, and mixed media pieces with high resolution scans and optional shipping planning.</p>
+            <span class="price">Starting from $120</span>
+          </article>
+          <article class="service-card">
+            <span class="service-kicker">05 / 3D</span>
+            <h3>3D Visualization</h3>
+            <p>Stylized product renders, reference models, scene mockups, and visual development support.</p>
+            <span class="price">Starting from $250</span>
+          </article>
+          <article class="service-card">
+            <span class="service-kicker">06 / Brand</span>
+            <h3>Identity Art</h3>
+            <p>Illustrated mascots, campaign visuals, brand characters, and custom visual systems.</p>
+            <span class="price">Starting from $300</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="process">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Process</p>
+            <h2 class="section-title">How projects <em>move</em></h2>
+          </div>
+          <p class="section-copy">A professional commission flow reduces confusion and helps visitors trust the site.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-step">
+            <span class="step-number">Step 01</span>
+            <h3>Brief</h3>
+            <p>Submit project details, references, timing, usage, and budget range through the request form.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-number">Step 02</span>
+            <h3>Quote</h3>
+            <p>Receive scope, timeline, price, file format plan, and revision terms before work begins.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-number">Step 03</span>
+            <h3>Delivery</h3>
+            <p>Approve sketches, review the final render, and receive production-ready files after final payment.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="hire">
+      <div class="shell hire-grid">
+        <div>
+          <p class="eyebrow">Work Together</p>
+          <h2 class="section-title">Start a <em>project</em></h2>
+          <p class="section-copy">Requests are saved locally in the admin panel. For a real public launch, connect this form to email or a backend.</p>
+          <div class="faq-list" style="margin-top: 26px;">
+            <article class="faq-item">
+              <h3>Usage rights</h3>
+              <p>Licensing depends on personal, commercial, exclusive, or studio use. Include the intended usage in the brief.</p>
+            </article>
+            <article class="faq-item">
+              <h3>Image references</h3>
+              <p>Add links in the brief for now. The admin upload area handles portfolio pictures and profile storage.</p>
+            </article>
+          </div>
+        </div>
+        <form class="form-panel" id="project-form">
+          <div class="field-grid">
+            <div class="field">
+              <label for="p-name">Full name *</label>
+              <input id="p-name" name="name" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="p-email">Email *</label>
+              <input id="p-email" name="email" type="email" autocomplete="email" required />
+            </div>
+          </div>
+          <div class="field-grid">
+            <div class="field">
+              <label for="p-company">Company / studio</label>
+              <input id="p-company" name="company" autocomplete="organization" />
+            </div>
+            <div class="field">
+              <label for="p-phone">Phone / WhatsApp</label>
+              <input id="p-phone" name="phone" type="tel" autocomplete="tel" />
+            </div>
+          </div>
+          <div class="field-grid">
+            <div class="field">
+              <label for="p-type">Project type *</label>
+              <select id="p-type" name="type" required>
+                <option value="">Select a service</option>
+                <option>Digital Illustration</option>
+                <option>Concept Art</option>
+                <option>Digital Painting</option>
+                <option>Traditional Artwork</option>
+                <option>3D Visualization</option>
+                <option>Identity Art</option>
+                <option>Other / Custom</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="p-budget">Budget range</label>
+              <select id="p-budget" name="budget">
+                <option value="">Not specified</option>
+                <option>Under $200</option>
+                <option>$200 - $500</option>
+                <option>$500 - $1,000</option>
+                <option>$1,000 - $3,000</option>
+                <option>$3,000+</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="p-deadline">Deadline</label>
+            <input id="p-deadline" name="deadline" type="date" />
+          </div>
+          <div class="field">
+            <label for="p-brief">Project brief *</label>
+            <textarea id="p-brief" name="brief" required placeholder="Style, mood, references, deliverables, and usage rights"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width: 100%;">Submit request</button>
+          <p class="form-note">This static version stores form data in this browser only.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="contact">
+      <div class="shell contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Stay <em>connected</em></h2>
+          <p class="section-copy">Add real contact and social links in Admin / Branding. Empty links stay hidden so the public UI remains clean.</p>
+          <div class="contact-methods">
+            <a class="contact-method" id="email-link" href="#hire"><span>Email</span><strong data-bind="emailText">Add email in admin</strong></a>
+            <a class="contact-method" href="#hire"><span>Availability</span><strong data-bind="availabilityText">2 open slots</strong></a>
+          </div>
+          <div class="social-links" id="social-links"></div>
+        </div>
+
+        <form class="form-panel" id="register-form">
+          <h3 style="margin: 0 0 18px; font-family: var(--font-display); font-size: 30px;">Updates list</h3>
+          <div class="field">
+            <label for="r-name">Full name *</label>
+            <input id="r-name" name="name" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="r-email">Email *</label>
+            <input id="r-email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="r-source">How did you find me?</label>
+            <select id="r-source" name="source">
+              <option value="">Select one</option>
+              <option>Instagram</option>
+              <option>Behance</option>
+              <option>ArtStation</option>
+              <option>Google Search</option>
+              <option>Referral</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <button class="btn btn-secondary" type="submit" style="width: 100%;">Register</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <div>
+        <strong data-bind="artistName">MOHAMMADREZA TORK</strong>
+        <div class="footer-copy">&copy; <span id="copyright-year">2026</span> <span data-bind="displayName">Mohammadreza Tork</span>. All rights reserved.</div>
+      </div>
+      <button class="btn btn-quiet" type="button" data-action="open-admin">Admin</button>
+    </div>
+  </footer>
+
+  <div class="utility-stack">
+    <button class="icon-btn" type="button" data-action="scroll-top" aria-label="Scroll to top">Top</button>
+    <button class="icon-btn" type="button" data-action="toggle-chat" aria-label="Open chat">Chat</button>
+  </div>
+
+  <section class="chat-window hidden" id="chat-window" aria-label="Studio assistant">
+    <div class="chat-head">
+      <div>
+        <strong>Studio Assistant</strong>
+        <span>Local helper / no API required</span>
+      </div>
+      <button class="icon-btn" type="button" data-action="toggle-chat" aria-label="Close chat">Close</button>
+    </div>
+    <div class="chat-messages" id="chat-messages">
+      <div class="message bot">Hello. I can answer quick questions about prices, availability, image slots, and the project form.</div>
+    </div>
+    <form class="chat-form" id="chat-form">
+      <input id="chat-input" autocomplete="off" placeholder="Ask about services or slots" />
+      <button class="btn btn-primary" type="submit">Send</button>
+    </form>
+  </section>
+
+  <section class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Artwork preview">
+    <div class="lightbox-stage">
+      <div class="lightbox-media" id="lightbox-media">
+        <img id="lightbox-img" alt="" hidden />
+        <div class="slot-placeholder" id="lightbox-empty" hidden>
+          <div>
+            <strong>Empty image slot</strong>
+            <span>Upload artwork from Admin</span>
+          </div>
+        </div>
+        <div class="watermark">&copy; <span data-bind="artistName">MOHAMMADREZA TORK</span></div>
+      </div>
+      <div class="lightbox-info">
+        <div>
+          <h3 class="lightbox-title" id="lightbox-title"></h3>
+          <p class="lightbox-meta" id="lightbox-meta"></p>
+        </div>
+        <div class="lightbox-actions">
+          <button class="btn btn-secondary" type="button" data-action="prev-lightbox">Previous</button>
+          <button class="btn btn-secondary" type="button" data-action="next-lightbox">Next</button>
+          <button class="btn btn-primary" type="button" data-action="close-lightbox">Close</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <section class="admin-overlay" id="admin-overlay" aria-modal="true" role="dialog" aria-label="Portfolio admin">
+    <form class="admin-login" id="admin-login">
+      <h2 style="margin: 0 0 6px; font-family: var(--font-display); font-size: 34px;">Admin access</h2>
+      <p style="margin: 0 0 22px; color: var(--muted);">Manage Mohammadreza name storage, artwork, picture slots, requests, and diagnostics.</p>
+      <div class="field">
+        <label for="admin-user">Username</label>
+        <input id="admin-user" autocomplete="username" required />
+      </div>
+      <div class="field">
+        <label for="admin-pass">Password</label>
+        <input id="admin-pass" type="password" autocomplete="current-password" required />
+      </div>
+      <button class="btn btn-primary" type="submit" style="width: 100%;">Sign in</button>
+      <button class="btn btn-quiet" type="button" data-action="close-admin" style="width: 100%; margin-top: 10px;">Cancel</button>
+      <p id="login-error" style="display: none; color: var(--danger); margin: 12px 0 0;">Invalid username or password.</p>
+    </form>
+
+    <div class="admin-panel" id="admin-panel">
+      <div class="admin-top">
+        <div>
+          <h2>Portfolio Admin</h2>
+          <div style="color: var(--quiet); font-size: 12px;">Local data namespace: <code>mrtork_</code></div>
+        </div>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <span class="status new" id="admin-badge">0 new</span>
+          <button class="btn btn-quiet" type="button" data-action="close-admin">Close</button>
+        </div>
+      </div>
+      <div class="admin-tabs" role="tablist">
+        <button class="admin-tab active" type="button" data-tab="overview">Overview</button>
+        <button class="admin-tab" type="button" data-tab="portfolio">Portfolio</button>
+        <button class="admin-tab" type="button" data-tab="upload">Upload / Slot</button>
+        <button class="admin-tab" type="button" data-tab="requests">Requests</button>
+        <button class="admin-tab" type="button" data-tab="branding">Branding</button>
+        <button class="admin-tab" type="button" data-tab="settings">Settings</button>
+        <button class="admin-tab" type="button" data-tab="debug">Debug</button>
+      </div>
+
+      <div class="admin-body">
+        <div class="admin-pane active" id="pane-overview">
+          <div class="admin-grid">
+            <div class="admin-card">
+              <h3>Public status</h3>
+              <p class="section-copy">Published items, empty slots, contacts, and requests update immediately after save.</p>
+              <div class="metric-list" style="margin-top: 16px;">
+                <div class="metric"><strong id="admin-total-projects">0</strong><span>Total portfolio items</span></div>
+                <div class="metric"><strong id="admin-empty-slots">0</strong><span>Empty picture slots</span></div>
+              </div>
+            </div>
+            <div class="admin-card">
+              <h3>Storage</h3>
+              <p class="section-copy" id="storage-text">Checking storage...</p>
+              <div class="meter" aria-hidden="true"><div class="meter-fill" id="storage-fill"></div></div>
+              <p class="form-note">Images are compressed before saving. Browser storage is usually around 5MB per origin.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="admin-pane" id="pane-portfolio">
+          <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+            <h3 style="margin: 0;">Portfolio items</h3>
+            <div style="display: flex; gap: 8px;">
+              <button class="btn btn-secondary" type="button" data-action="new-slot">Add empty slot</button>
+              <button class="btn btn-primary" type="button" data-action="go-upload">Upload artwork</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Title</th><th>Category</th><th>Year</th><th>Status</th><th>Image</th><th>Actions</th></tr>
+              </thead>
+              <tbody id="projects-table"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="admin-pane" id="pane-upload">
+          <div class="admin-grid">
+            <div class="admin-card">
+              <h3>Image upload</h3>
+              <div class="upload-zone" id="upload-zone" tabindex="0">
+                <div>
+                  <strong>Drop artwork here</strong>
+                  <p style="margin: 8px 0 0;">JPG, PNG, WebP, or GIF. Large images are resized for local storage.</p>
+                </div>
+              </div>
+              <input class="hidden-file" id="file-input" type="file" accept="image/*" />
+              <div class="preview-frame" id="preview-frame">
+                <img id="preview-img" alt="Upload preview" />
+              </div>
+              <button class="btn btn-secondary" type="button" data-action="choose-file" style="width: 100%;">Choose image</button>
+            </div>
+            <form class="admin-card" id="upload-form">
+              <h3>Artwork details</h3>
+              <div class="field">
+                <label for="up-title">Title *</label>
+                <input id="up-title" required />
+              </div>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="up-category">Category</label>
+                  <select id="up-category">
+                    <option value="2d">2D Digital</option>
+                    <option value="painting">Digital Painting</option>
+                    <option value="concept">Concept Art</option>
+                    <option value="traditional">Traditional</option>
+                    <option value="3d">3D / CGI</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="up-year">Year</label>
+                  <input id="up-year" type="number" min="2000" max="2035" />
+                </div>
+              </div>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="up-ratio">Image ratio</label>
+                  <select id="up-ratio">
+                    <option value="4/3">Standard 4:3</option>
+                    <option value="1/1">Square 1:1</option>
+                    <option value="4/5">Portrait 4:5</option>
+                    <option value="16/9">Wide 16:9</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="up-status">Status</label>
+                  <select id="up-status">
+                    <option value="published">Published</option>
+                    <option value="draft">Draft</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="up-desc">Description</label>
+                <textarea id="up-desc" placeholder="Short note, medium, client, or mood"></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit" style="width: 100%;">Save portfolio item</button>
+              <p class="form-note">Leave the image empty to create a free picture slot.</p>
+            </form>
+          </div>
+        </div>
+
+        <div class="admin-pane" id="pane-requests">
+          <div class="admin-card" style="margin-bottom: 16px;">
+            <h3>Project requests</h3>
+            <div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Type</th><th>Budget</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead><tbody id="requests-table"></tbody></table></div>
+          </div>
+          <div class="admin-card">
+            <h3>Registered contacts</h3>
+            <div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Source</th><th>Date</th><th>Actions</th></tr></thead><tbody id="contacts-table"></tbody></table></div>
+          </div>
+        </div>
+
+        <form class="admin-pane" id="pane-branding">
+          <div class="admin-grid">
+            <div class="admin-card">
+              <h3>Name storage</h3>
+              <div class="field">
+                <label for="set-artist-name">Artist / brand name</label>
+                <input id="set-artist-name" />
+              </div>
+              <div class="field">
+                <label for="set-display-name">Display name for footer</label>
+                <input id="set-display-name" />
+              </div>
+              <div class="field">
+                <label for="set-hero-accent">Hero first line</label>
+                <input id="set-hero-accent" />
+              </div>
+              <div class="field">
+                <label for="set-tagline">Tagline</label>
+                <input id="set-tagline" />
+              </div>
+              <div class="field">
+                <label for="set-hero-lead">Hero summary</label>
+                <textarea id="set-hero-lead"></textarea>
+              </div>
+              <div class="field">
+                <label for="set-bio">About bio</label>
+                <textarea id="set-bio" style="min-height: 180px;"></textarea>
+              </div>
+            </div>
+
+            <div class="admin-card">
+              <h3>Profile and links</h3>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="set-slots">Open slots</label>
+                  <input id="set-slots" type="number" min="0" max="20" />
+                </div>
+                <div class="field">
+                  <label for="set-response">Reply time</label>
+                  <input id="set-response" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="set-email">Email</label>
+                <input id="set-email" type="email" />
+              </div>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="set-instagram">Instagram URL</label>
+                  <input id="set-instagram" type="url" />
+                </div>
+                <div class="field">
+                  <label for="set-behance">Behance URL</label>
+                  <input id="set-behance" type="url" />
+                </div>
+              </div>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="set-artstation">ArtStation URL</label>
+                  <input id="set-artstation" type="url" />
+                </div>
+                <div class="field">
+                  <label for="set-linkedin">LinkedIn URL</label>
+                  <input id="set-linkedin" type="url" />
+                </div>
+              </div>
+              <div class="field">
+                <label>Profile picture</label>
+                <input class="hidden-file" id="profile-input" type="file" accept="image/*" />
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                  <button class="btn btn-secondary" type="button" data-action="choose-profile">Upload profile photo</button>
+                  <button class="btn btn-danger" type="button" data-action="remove-profile">Remove photo</button>
+                </div>
+              </div>
+              <button class="btn btn-primary" type="submit" style="width: 100%;">Save branding</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="admin-pane" id="pane-settings">
+          <div class="admin-grid">
+            <form class="admin-card" id="password-form">
+              <h3>Admin password</h3>
+              <p class="section-copy">This is client-side protection for a static file. Use a real backend for public production admin.</p>
+              <div class="field">
+                <label for="new-password">New password</label>
+                <input id="new-password" type="password" autocomplete="new-password" />
+              </div>
+              <button class="btn btn-primary" type="submit" style="width: 100%;">Update password</button>
+            </form>
+            <div class="admin-card">
+              <h3>Backup</h3>
+              <p class="section-copy">Export or import the local data that powers this page.</p>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px;">
+                <button class="btn btn-secondary" type="button" data-action="export-data">Export JSON</button>
+                <button class="btn btn-secondary" type="button" data-action="import-data">Import JSON</button>
+                <button class="btn btn-danger" type="button" data-action="clear-data">Clear site data</button>
+              </div>
+              <input class="hidden-file" id="import-input" type="file" accept="application/json,.json" />
+            </div>
+          </div>
+        </div>
+
+        <div class="admin-pane" id="pane-debug">
+          <div class="admin-card">
+            <div style="display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-bottom: 14px;">
+              <h3 style="margin: 0;">Diagnostics</h3>
+              <button class="btn btn-secondary" type="button" data-action="run-diagnostics">Run diagnostics</button>
+            </div>
+            <div class="diagnostics" id="diagnostics-output">Diagnostics have not run yet.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const PREFIX = "mrtork_";
+      const LEGACY_PREFIX = "amin_";
+      const DEFAULT_PASSWORD_HASH = btoa("Nnnmmm222sss");
+      const MAX_IMAGE_DIMENSION = 1400;
+      const IMAGE_QUALITY = 0.78;
+      const CATEGORIES = [
+        ["all", "All work"],
+        ["2d", "2D Digital"],
+        ["painting", "Digital Painting"],
+        ["concept", "Concept Art"],
+        ["traditional", "Traditional"],
+        ["3d", "3D / CGI"],
+        ["slot", "Image slots"]
+      ];
+
+      const DEFAULT_SETTINGS = {
+        artistName: "MOHAMMADREZA TORK",
+        displayName: "Mohammadreza Tork",
+        heroAccent: "Mohammadreza",
+        tagline: "Digital Artist / Visual Designer / Illustrator",
+        heroLead: "Portfolio, commission desk, image storage, and admin tools in one refined single-page site.",
+        bio: "I am a digital artist and visual designer focused on 2D illustration, digital painting, concept art, traditional drawing, and selected 3D visualization work.\n\nThis portfolio is built to keep artwork, picture slots, project requests, and Mohammadreza branding editable from one local admin panel.",
+        availableSlots: 2,
+        responseTime: "24-48h",
+        email: "",
+        instagram: "",
+        behance: "",
+        artstation: "",
+        linkedin: "",
+        profileImage: ""
+      };
+
+      const seedProjects = () => [
+        makeProject({ title: "Featured Image Slot 01", category: "2d", description: "Reserved for a polished 2D illustration.", ratio: "4/3", isSlot: true }),
+        makeProject({ title: "Featured Image Slot 02", category: "painting", description: "Reserved for a digital painting or portrait.", ratio: "4/5", isSlot: true }),
+        makeProject({ title: "Featured Image Slot 03", category: "concept", description: "Reserved for character or environment concept art.", ratio: "16/9", isSlot: true }),
+        makeProject({ title: "Featured Image Slot 04", category: "traditional", description: "Reserved for scanned traditional artwork.", ratio: "1/1", isSlot: true }),
+        makeProject({ title: "Featured Image Slot 05", category: "3d", description: "Reserved for 3D visualization or render work.", ratio: "4/3", isSlot: true }),
+        makeProject({ title: "Featured Image Slot 06", category: "2d", description: "Reserved for a future portfolio highlight.", ratio: "4/3", isSlot: true })
+      ];
+
+      const state = {
+        filter: "all",
+        lightboxIndex: -1,
+        adminAuthed: false,
+        pendingImage: "",
+        errors: []
+      };
+
+      const $ = (selector, root = document) => root.querySelector(selector);
+      const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+
+      const DB = {
+        get(key, fallback) {
+          try {
+            const value = localStorage.getItem(PREFIX + key);
+            if (value === null) return fallback;
+            return JSON.parse(value);
+          } catch (error) {
+            state.errors.push(`DB get failed for ${key}: ${error.message}`);
+            return fallback;
+          }
+        },
+        set(key, value) {
+          try {
+            localStorage.setItem(PREFIX + key, JSON.stringify(value));
+            updateStorageMeter();
+            return true;
+          } catch (error) {
+            state.errors.push(`DB set failed for ${key}: ${error.message}`);
+            showToast("Storage is full. Delete older images or export data first.", "error");
+            return false;
+          }
+        },
+        remove(key) {
+          localStorage.removeItem(PREFIX + key);
+          updateStorageMeter();
+        }
+      };
+
+      function uid() {
+        return "id-" + Math.random().toString(36).slice(2) + "-" + Date.now().toString(36);
+      }
+
+      function makeProject(input = {}) {
+        return {
+          id: input.id || uid(),
+          title: input.title || "Untitled artwork",
+          category: input.category || "2d",
+          year: Number(input.year) || new Date().getFullYear(),
+          status: input.status || "published",
+          description: input.description || "",
+          ratio: input.ratio || input.aspectRatio || "4/3",
+          imageData: input.imageData || "",
+          isSlot: Boolean(input.isSlot || !input.imageData),
+          createdAt: input.createdAt || Date.now()
+        };
+      }
+
+      function escapeHtml(value) {
+        const div = document.createElement("div");
+        div.textContent = value == null ? "" : String(value);
+        return div.innerHTML;
+      }
+
+      function normalizeUrl(value) {
+        const text = String(value || "").trim();
+        if (!text) return "";
+        if (/^(https?:\/\/|mailto:)/i.test(text)) return text;
+        return "";
+      }
+
+      function getSettings() {
+        return { ...DEFAULT_SETTINGS, ...(DB.get("settings", {}) || {}) };
+      }
+
+      function saveSettings(settings) {
+        DB.set("settings", { ...getSettings(), ...settings });
+        applySettings();
+      }
+
+      function getProjects() {
+        return (DB.get("projects", []) || []).map(project => makeProject(project));
+      }
+
+      function saveProjects(projects) {
+        if (DB.set("projects", projects)) {
+          renderAll();
+        }
+      }
+
+      function getRequests() {
+        return DB.get("requests", []) || [];
+      }
+
+      function getContacts() {
+        return DB.get("contacts", []) || [];
+      }
+
+      function migrateLegacyData() {
+        const modernExists = localStorage.getItem(PREFIX + "projects") !== null || localStorage.getItem(PREFIX + "settings") !== null;
+        if (modernExists) return;
+
+        ["projects", "requests", "contacts", "settings", "adminPass"].forEach(key => {
+          const oldValue = localStorage.getItem(LEGACY_PREFIX + key);
+          if (oldValue !== null) localStorage.setItem(PREFIX + key, oldValue);
+        });
+      }
+
+      function ensureInitialData() {
+        if (localStorage.getItem(PREFIX + "settings") === null) DB.set("settings", DEFAULT_SETTINGS);
+        if (localStorage.getItem(PREFIX + "projects") === null) DB.set("projects", seedProjects());
+        if (localStorage.getItem(PREFIX + "requests") === null) DB.set("requests", []);
+        if (localStorage.getItem(PREFIX + "contacts") === null) DB.set("contacts", []);
+      }
+
+      function applySettings() {
+        const settings = getSettings();
+        $$("[data-bind='artistName']").forEach(el => { el.textContent = settings.artistName || DEFAULT_SETTINGS.artistName; });
+        $$("[data-bind='displayName']").forEach(el => { el.textContent = settings.displayName || DEFAULT_SETTINGS.displayName; });
+        $$("[data-bind='heroAccent']").forEach(el => { el.textContent = settings.heroAccent || DEFAULT_SETTINGS.heroAccent; });
+        $$("[data-bind='tagline']").forEach(el => { el.textContent = settings.tagline || DEFAULT_SETTINGS.tagline; });
+        $$("[data-bind='heroLead']").forEach(el => { el.textContent = settings.heroLead || DEFAULT_SETTINGS.heroLead; });
+        $$("[data-bind='availableSlots']").forEach(el => { el.textContent = Number(settings.availableSlots) || 0; });
+        $$("[data-bind='responseTime']").forEach(el => { el.textContent = settings.responseTime || DEFAULT_SETTINGS.responseTime; });
+        $$("[data-bind='availabilityText']").forEach(el => {
+          const slots = Number(settings.availableSlots) || 0;
+          el.textContent = `${slots} open slot${slots === 1 ? "" : "s"}`;
+        });
+
+        $("#bio-text").textContent = settings.bio || DEFAULT_SETTINGS.bio;
+        $("#copyright-year").textContent = String(new Date().getFullYear());
+
+        const emailLink = $("#email-link");
+        const emailText = $("[data-bind='emailText']");
+        if (settings.email) {
+          emailLink.href = `mailto:${settings.email}`;
+          emailText.textContent = settings.email;
+        } else {
+          emailLink.href = "#hire";
+          emailText.textContent = "Add email in admin";
+        }
+
+        const profile = $("#profile-image");
+        const empty = $("#profile-empty");
+        if (settings.profileImage) {
+          profile.src = settings.profileImage;
+          profile.hidden = false;
+          empty.hidden = true;
+        } else {
+          profile.removeAttribute("src");
+          profile.hidden = true;
+          empty.hidden = false;
+        }
+
+        renderSocialLinks(settings);
+        fillBrandingForm(settings);
+      }
+
+      function renderSocialLinks(settings) {
+        const links = [
+          ["Instagram", settings.instagram],
+          ["Behance", settings.behance],
+          ["ArtStation", settings.artstation],
+          ["LinkedIn", settings.linkedin]
+        ].filter(([, url]) => normalizeUrl(url));
+
+        $("#social-links").innerHTML = links.map(([label, url]) => (
+          `<a class="social-link" href="${escapeHtml(normalizeUrl(url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)}</a>`
+        )).join("");
+      }
+
+      function categoryLabel(value) {
+        return (CATEGORIES.find(([key]) => key === value) || [value, value])[1];
+      }
+
+      function publishedProjects() {
+        return getProjects().filter(project => project.status === "published");
+      }
+
+      function filteredProjects() {
+        const projects = publishedProjects();
+        if (state.filter === "all") return projects;
+        if (state.filter === "slot") return projects.filter(project => !project.imageData);
+        return projects.filter(project => project.category === state.filter);
+      }
+
+      function renderFilters() {
+        const projects = publishedProjects();
+        $("#filters").innerHTML = CATEGORIES.map(([key, label]) => {
+          const count = key === "all"
+            ? projects.length
+            : key === "slot"
+              ? projects.filter(project => !project.imageData).length
+              : projects.filter(project => project.category === key).length;
+          return `<button class="filter-btn${state.filter === key ? " active" : ""}" type="button" data-filter="${key}">${escapeHtml(label)} <span class="filter-count">${count}</span></button>`;
+        }).join("");
+      }
+
+      function renderPortfolio() {
+        const projects = filteredProjects();
+        const allProjects = getProjects();
+        const grid = $("#portfolio-grid");
+        $("#metric-projects").textContent = String(publishedProjects().filter(project => project.imageData).length);
+
+        if (!projects.length) {
+          grid.innerHTML = `<div class="work-card" style="grid-column: 1 / -1;"><div class="work-body"><h3 class="work-title">No items in this filter</h3><p class="work-desc">Use Admin / Upload to add artwork or create an empty picture slot.</p></div></div>`;
+          return;
+        }
+
+        grid.innerHTML = projects.map(project => {
+          const index = allProjects.findIndex(item => item.id === project.id);
+          const media = project.imageData
+            ? `<img src="${project.imageData}" alt="${escapeHtml(project.title)}" loading="lazy" />`
+            : `<div class="slot-placeholder"><div><strong>Picture slot</strong><span>Ready for upload</span></div></div>`;
+
+          return `
+            <article class="work-card">
+              <button class="work-button" type="button" data-lightbox="${index}" aria-label="Open ${escapeHtml(project.title)}">
+                <div class="work-media" data-ratio="${escapeHtml(project.ratio || "4/3")}">
+                  ${media}
+                  <span class="work-tag">${escapeHtml(categoryLabel(project.category))}</span>
+                </div>
+                <div class="work-body">
+                  <h3 class="work-title">${escapeHtml(project.title)}</h3>
+                  <p class="work-desc">${escapeHtml(project.description || (project.imageData ? "Selected portfolio artwork." : "Free image slot waiting for artwork."))}</p>
+                  <div class="work-meta"><span>${escapeHtml(project.year)}</span><span>${project.imageData ? "Preview" : "Slot"}</span></div>
+                </div>
+              </button>
+            </article>
+          `;
+        }).join("");
+      }
+
+      function renderAdmin() {
+        const projects = getProjects();
+        const requests = getRequests();
+        const contacts = getContacts();
+        const slots = projects.filter(project => !project.imageData).length;
+        const newRequests = requests.filter(request => request.status === "new").length;
+
+        $("#admin-total-projects").textContent = String(projects.length);
+        $("#admin-empty-slots").textContent = String(slots);
+        $("#admin-badge").textContent = `${newRequests} new`;
+
+        $("#projects-table").innerHTML = projects.length ? projects.map((project, index) => `
+          <tr>
+            <td><strong style="color: var(--text);">${escapeHtml(project.title)}</strong><br><span style="color: var(--quiet);">${escapeHtml(project.description || "")}</span></td>
+            <td>${escapeHtml(categoryLabel(project.category))}</td>
+            <td>${escapeHtml(project.year)}</td>
+            <td><span class="status ${escapeHtml(project.status)}">${escapeHtml(project.status)}</span></td>
+            <td>${project.imageData ? "Stored" : "Empty slot"}</td>
+            <td>
+              <button class="btn btn-quiet" type="button" data-project-toggle="${index}">${project.status === "published" ? "Draft" : "Publish"}</button>
+              <button class="btn btn-danger" type="button" data-project-delete="${index}">Delete</button>
+            </td>
+          </tr>
+        `).join("") : `<tr><td colspan="6">No portfolio items yet.</td></tr>`;
+
+        $("#requests-table").innerHTML = requests.length ? requests.map((request, index) => `
+          <tr>
+            <td>${escapeHtml(request.name)}</td>
+            <td>${escapeHtml(request.email)}</td>
+            <td>${escapeHtml(request.type)}</td>
+            <td>${escapeHtml(request.budget || "Not specified")}</td>
+            <td>${escapeHtml(request.date)}</td>
+            <td><span class="status ${request.status === "new" ? "new" : ""}">${escapeHtml(request.status)}</span></td>
+            <td>
+              <button class="btn btn-quiet" type="button" data-request-read="${index}">Mark read</button>
+              <button class="btn btn-danger" type="button" data-request-delete="${index}">Delete</button>
+            </td>
+          </tr>
+        `).join("") : `<tr><td colspan="7">No project requests yet.</td></tr>`;
+
+        $("#contacts-table").innerHTML = contacts.length ? contacts.map((contact, index) => `
+          <tr>
+            <td>${escapeHtml(contact.name)}</td>
+            <td>${escapeHtml(contact.email)}</td>
+            <td>${escapeHtml(contact.source || "")}</td>
+            <td>${escapeHtml(contact.date)}</td>
+            <td><button class="btn btn-danger" type="button" data-contact-delete="${index}">Delete</button></td>
+          </tr>
+        `).join("") : `<tr><td colspan="5">No contacts registered yet.</td></tr>`;
+
+        updateStorageMeter();
+      }
+
+      function renderAll() {
+        renderFilters();
+        renderPortfolio();
+        renderAdmin();
+      }
+
+      function openLightbox(index) {
+        const projects = getProjects();
+        const project = projects[index];
+        if (!project) return;
+
+        state.lightboxIndex = index;
+        $("#lightbox-title").textContent = project.title;
+        $("#lightbox-meta").textContent = `${categoryLabel(project.category)} / ${project.year} / ${project.imageData ? "stored image" : "empty picture slot"}`;
+        const image = $("#lightbox-img");
+        const empty = $("#lightbox-empty");
+        if (project.imageData) {
+          image.src = project.imageData;
+          image.alt = project.title;
+          image.hidden = false;
+          empty.hidden = true;
+        } else {
+          image.hidden = true;
+          image.removeAttribute("src");
+          empty.hidden = false;
+        }
+
+        $("#lightbox").classList.add("visible");
+        document.body.classList.add("no-scroll");
+      }
+
+      function closeLightbox() {
+        $("#lightbox").classList.remove("visible");
+        document.body.classList.remove("no-scroll");
+        state.lightboxIndex = -1;
+      }
+
+      function moveLightbox(delta) {
+        const projects = publishedProjects();
+        if (!projects.length) return;
+        const all = getProjects();
+        const currentProject = all[state.lightboxIndex];
+        const currentPublishedIndex = projects.findIndex(project => project.id === currentProject?.id);
+        const next = projects[(currentPublishedIndex + delta + projects.length) % projects.length];
+        openLightbox(all.findIndex(project => project.id === next.id));
+      }
+
+      function showToast(message, type = "success") {
+        const toast = $("#toast");
+        toast.textContent = message;
+        toast.className = `toast show ${type}`;
+        clearTimeout(showToast.timer);
+        showToast.timer = setTimeout(() => toast.classList.remove("show"), 3600);
+      }
+
+      function setChatOpen(open) {
+        $("#chat-window").classList.toggle("hidden", !open);
+        if (open) $("#chat-input").focus();
+      }
+
+      function chatReply(message) {
+        const lower = message.toLowerCase();
+        const settings = getSettings();
+        if (lower.includes("slot") || lower.includes("available") || lower.includes("free")) {
+          return `There are ${settings.availableSlots || 0} open commission slots. Empty picture slots can be added from Admin / Upload.`;
+        }
+        if (lower.includes("price") || lower.includes("cost") || lower.includes("budget")) {
+          return "Starting prices are listed in Services. For an exact quote, submit the project form with usage, deadline, and references.";
+        }
+        if (lower.includes("upload") || lower.includes("picture") || lower.includes("image")) {
+          return "Open Admin, choose Upload / Slot, then save an artwork with or without an image. Images are compressed and stored locally.";
+        }
+        if (lower.includes("contact") || lower.includes("email")) {
+          return settings.email ? `You can email ${settings.email} or use the project form.` : "Use the project form for now. Add a public email from Admin / Branding.";
+        }
+        return "I can help with services, prices, availability, image slots, and how to use the project form.";
+      }
+
+      function appendMessage(text, who) {
+        const wrap = $("#chat-messages");
+        const el = document.createElement("div");
+        el.className = `message ${who}`;
+        el.textContent = text;
+        wrap.appendChild(el);
+        wrap.scrollTop = wrap.scrollHeight;
+      }
+
+      function submitProject(event) {
+        event.preventDefault();
+        const form = event.currentTarget;
+        if (!form.reportValidity()) return;
+        const request = {
+          id: uid(),
+          name: $("#p-name").value.trim(),
+          email: $("#p-email").value.trim(),
+          company: $("#p-company").value.trim(),
+          phone: $("#p-phone").value.trim(),
+          type: $("#p-type").value,
+          budget: $("#p-budget").value,
+          deadline: $("#p-deadline").value,
+          brief: $("#p-brief").value.trim(),
+          date: new Date().toLocaleDateString(),
+          status: "new",
+          createdAt: Date.now()
+        };
+        DB.set("requests", [request, ...getRequests()]);
+        form.reset();
+        renderAdmin();
+        showToast("Project request saved in Admin / Requests.");
+      }
+
+      function submitRegister(event) {
+        event.preventDefault();
+        const form = event.currentTarget;
+        if (!form.reportValidity()) return;
+        const contact = {
+          id: uid(),
+          name: $("#r-name").value.trim(),
+          email: $("#r-email").value.trim(),
+          source: $("#r-source").value,
+          date: new Date().toLocaleDateString(),
+          createdAt: Date.now()
+        };
+        DB.set("contacts", [contact, ...getContacts()]);
+        form.reset();
+        renderAdmin();
+        showToast("Contact registered locally.");
+      }
+
+      function openAdmin() {
+        $("#admin-overlay").classList.add("visible");
+        if (state.adminAuthed) {
+          showAdminPanel();
+        } else {
+          $("#admin-login").style.display = "block";
+          $("#admin-panel").classList.remove("active");
+          setTimeout(() => $("#admin-user").focus(), 50);
+        }
+      }
+
+      function closeAdmin() {
+        $("#admin-overlay").classList.remove("visible");
+      }
+
+      function showAdminPanel() {
+        $("#admin-login").style.display = "none";
+        $("#admin-panel").classList.add("active");
+        renderAdmin();
+      }
+
+      function loginAdmin(event) {
+        event.preventDefault();
+        const user = $("#admin-user").value.trim();
+        const pass = $("#admin-pass").value;
+        const passHash = DB.get("adminPass", DEFAULT_PASSWORD_HASH);
+        if (user === "admin" && btoa(pass) === passHash) {
+          state.adminAuthed = true;
+          $("#login-error").style.display = "none";
+          $("#admin-pass").value = "";
+          showAdminPanel();
+          showToast("Admin unlocked.");
+        } else {
+          $("#login-error").style.display = "block";
+          $("#admin-pass").value = "";
+        }
+      }
+
+      function switchAdminTab(tab) {
+        $$(".admin-tab").forEach(button => button.classList.toggle("active", button.dataset.tab === tab));
+        $$(".admin-pane").forEach(pane => pane.classList.toggle("active", pane.id === `pane-${tab}`));
+      }
+
+      async function compressImage(file, targetRatio = null) {
+        if (!file.type.startsWith("image/")) throw new Error("Please choose an image file.");
+        if (file.size > 24 * 1024 * 1024) throw new Error("Image is too large. Use a file below 24MB.");
+
+        const dataUrl = await new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(reader.result);
+          reader.onerror = () => reject(new Error("Could not read image file."));
+          reader.readAsDataURL(file);
+        });
+
+        const image = await new Promise((resolve, reject) => {
+          const img = new Image();
+          img.onload = () => resolve(img);
+          img.onerror = () => reject(new Error("Could not decode image."));
+          img.src = dataUrl;
+        });
+
+        let width = image.width;
+        let height = image.height;
+        const scale = Math.min(1, MAX_IMAGE_DIMENSION / Math.max(width, height));
+        width = Math.max(1, Math.round(width * scale));
+        height = Math.max(1, Math.round(height * scale));
+
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        const context = canvas.getContext("2d", { alpha: false });
+        context.fillStyle = "#101310";
+        context.fillRect(0, 0, width, height);
+        context.drawImage(image, 0, 0, width, height);
+        return canvas.toDataURL("image/jpeg", IMAGE_QUALITY);
+      }
+
+      async function handleFile(file, kind = "project") {
+        try {
+          const dataUrl = await compressImage(file);
+          if (kind === "profile") {
+            saveSettings({ profileImage: dataUrl });
+            showToast("Profile picture saved.");
+            return;
+          }
+          state.pendingImage = dataUrl;
+          $("#preview-img").src = dataUrl;
+          $("#preview-frame").classList.add("visible");
+          if (!$("#up-title").value.trim()) $("#up-title").value = file.name.replace(/\.[^.]+$/, "").replace(/[-_]+/g, " ");
+          showToast("Image ready. Add details and save.");
+        } catch (error) {
+          showToast(error.message, "error");
+        }
+      }
+
+      function saveUpload(event) {
+        event.preventDefault();
+        const title = $("#up-title").value.trim();
+        if (!title) {
+          showToast("Add a title first.", "error");
+          return;
+        }
+        const project = makeProject({
+          title,
+          category: $("#up-category").value,
+          year: Number($("#up-year").value) || new Date().getFullYear(),
+          ratio: $("#up-ratio").value,
+          status: $("#up-status").value,
+          description: $("#up-desc").value.trim(),
+          imageData: state.pendingImage,
+          isSlot: !state.pendingImage
+        });
+        saveProjects([project, ...getProjects()]);
+        event.currentTarget.reset();
+        $("#up-year").value = String(new Date().getFullYear());
+        $("#preview-frame").classList.remove("visible");
+        $("#preview-img").removeAttribute("src");
+        $("#file-input").value = "";
+        state.pendingImage = "";
+        switchAdminTab("portfolio");
+        showToast(project.imageData ? "Artwork saved." : "Empty picture slot created.");
+      }
+
+      function addEmptySlot() {
+        const count = getProjects().filter(project => !project.imageData).length + 1;
+        const slot = makeProject({
+          title: `Free Picture Slot ${String(count).padStart(2, "0")}`,
+          category: "2d",
+          description: "Reserved for a future portfolio image.",
+          ratio: "4/3",
+          isSlot: true
+        });
+        saveProjects([slot, ...getProjects()]);
+        showToast("New empty picture slot added.");
+      }
+
+      function toggleProject(index) {
+        const projects = getProjects();
+        if (!projects[index]) return;
+        projects[index].status = projects[index].status === "published" ? "draft" : "published";
+        saveProjects(projects);
+      }
+
+      function deleteProject(index) {
+        if (!confirm("Delete this portfolio item?")) return;
+        const projects = getProjects();
+        projects.splice(index, 1);
+        saveProjects(projects);
+        showToast("Portfolio item deleted.");
+      }
+
+      function markRequestRead(index) {
+        const requests = getRequests();
+        if (!requests[index]) return;
+        requests[index].status = "read";
+        DB.set("requests", requests);
+        renderAdmin();
+      }
+
+      function deleteRequest(index) {
+        const requests = getRequests();
+        requests.splice(index, 1);
+        DB.set("requests", requests);
+        renderAdmin();
+      }
+
+      function deleteContact(index) {
+        const contacts = getContacts();
+        contacts.splice(index, 1);
+        DB.set("contacts", contacts);
+        renderAdmin();
+      }
+
+      function fillBrandingForm(settings) {
+        const map = {
+          "set-artist-name": settings.artistName,
+          "set-display-name": settings.displayName,
+          "set-hero-accent": settings.heroAccent,
+          "set-tagline": settings.tagline,
+          "set-hero-lead": settings.heroLead,
+          "set-bio": settings.bio,
+          "set-slots": settings.availableSlots,
+          "set-response": settings.responseTime,
+          "set-email": settings.email,
+          "set-instagram": settings.instagram,
+          "set-behance": settings.behance,
+          "set-artstation": settings.artstation,
+          "set-linkedin": settings.linkedin
+        };
+        Object.entries(map).forEach(([id, value]) => {
+          const el = document.getElementById(id);
+          if (el && document.activeElement !== el) el.value = value || "";
+        });
+      }
+
+      function saveBranding(event) {
+        event.preventDefault();
+        saveSettings({
+          artistName: $("#set-artist-name").value.trim() || DEFAULT_SETTINGS.artistName,
+          displayName: $("#set-display-name").value.trim() || DEFAULT_SETTINGS.displayName,
+          heroAccent: $("#set-hero-accent").value.trim() || DEFAULT_SETTINGS.heroAccent,
+          tagline: $("#set-tagline").value.trim() || DEFAULT_SETTINGS.tagline,
+          heroLead: $("#set-hero-lead").value.trim() || DEFAULT_SETTINGS.heroLead,
+          bio: $("#set-bio").value.trim() || DEFAULT_SETTINGS.bio,
+          availableSlots: Math.max(0, Number($("#set-slots").value) || 0),
+          responseTime: $("#set-response").value.trim() || DEFAULT_SETTINGS.responseTime,
+          email: $("#set-email").value.trim(),
+          instagram: $("#set-instagram").value.trim(),
+          behance: $("#set-behance").value.trim(),
+          artstation: $("#set-artstation").value.trim(),
+          linkedin: $("#set-linkedin").value.trim()
+        });
+        showToast("Branding saved.");
+      }
+
+      function updatePassword(event) {
+        event.preventDefault();
+        const password = $("#new-password").value;
+        if (password.length < 6) {
+          showToast("Use at least 6 characters.", "error");
+          return;
+        }
+        DB.set("adminPass", btoa(password));
+        $("#new-password").value = "";
+        showToast("Admin password updated.");
+      }
+
+      function exportData() {
+        const data = {
+          exportedAt: new Date().toISOString(),
+          settings: getSettings(),
+          projects: getProjects(),
+          requests: getRequests(),
+          contacts: getContacts(),
+          adminPass: DB.get("adminPass", DEFAULT_PASSWORD_HASH)
+        };
+        const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const anchor = document.createElement("a");
+        anchor.href = url;
+        anchor.download = "mohammadreza-portfolio-backup.json";
+        anchor.click();
+        URL.revokeObjectURL(url);
+      }
+
+      function importDataFile(file) {
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const data = JSON.parse(reader.result);
+            if (data.settings) DB.set("settings", { ...DEFAULT_SETTINGS, ...data.settings });
+            if (Array.isArray(data.projects)) DB.set("projects", data.projects.map(project => makeProject(project)));
+            if (Array.isArray(data.requests)) DB.set("requests", data.requests);
+            if (Array.isArray(data.contacts)) DB.set("contacts", data.contacts);
+            if (data.adminPass) DB.set("adminPass", data.adminPass);
+            applySettings();
+            renderAll();
+            showToast("Backup imported.");
+          } catch (error) {
+            showToast("Invalid JSON backup.", "error");
+          }
+        };
+        reader.readAsText(file);
+      }
+
+      function clearData() {
+        if (!confirm("Clear all Mohammadreza portfolio data from this browser?")) return;
+        Object.keys(localStorage).filter(key => key.startsWith(PREFIX)).forEach(key => localStorage.removeItem(key));
+        ensureInitialData();
+        applySettings();
+        renderAll();
+        showToast("Site data reset.");
+      }
+
+      function storageUsage() {
+        const bytes = Object.keys(localStorage)
+          .filter(key => key.startsWith(PREFIX))
+          .reduce((total, key) => total + (key.length + localStorage.getItem(key).length) * 2, 0);
+        const mb = bytes / 1024 / 1024;
+        const limit = 5;
+        return { bytes, mb, percent: Math.min(100, Math.round((mb / limit) * 100)) };
+      }
+
+      function updateStorageMeter() {
+        const text = $("#storage-text");
+        const fill = $("#storage-fill");
+        if (!text || !fill) return;
+        const usage = storageUsage();
+        text.textContent = `${usage.mb.toFixed(2)}MB used, roughly ${usage.percent}% of a typical 5MB browser limit.`;
+        fill.style.width = usage.percent + "%";
+        fill.classList.toggle("warn", usage.percent > 78);
+      }
+
+      function runDiagnostics() {
+        const ids = $$("[id]").map(el => el.id);
+        const duplicateIds = ids.filter((id, index) => ids.indexOf(id) !== index);
+        const projects = getProjects();
+        const required = ["portfolio-grid", "filters", "admin-overlay", "lightbox", "project-form", "upload-form"];
+        const missing = required.filter(id => !document.getElementById(id));
+        const usage = storageUsage();
+        const lines = [
+          `Date: ${new Date().toISOString()}`,
+          `LocalStorage prefix: ${PREFIX}`,
+          `Projects: ${projects.length}`,
+          `Published: ${publishedProjects().length}`,
+          `Empty image slots: ${projects.filter(project => !project.imageData).length}`,
+          `Requests: ${getRequests().length}`,
+          `Contacts: ${getContacts().length}`,
+          `Storage: ${usage.mb.toFixed(2)}MB (${usage.percent}%)`,
+          `Duplicate IDs: ${duplicateIds.length ? duplicateIds.join(", ") : "none"}`,
+          `Missing required nodes: ${missing.length ? missing.join(", ") : "none"}`,
+          `Captured errors: ${state.errors.length ? state.errors.join(" | ") : "none"}`,
+          "Status: diagnostics complete"
+        ];
+        $("#diagnostics-output").textContent = lines.join("\n");
+      }
+
+      function initCanvas() {
+        const canvas = $("#hero-canvas");
+        const context = canvas.getContext("2d");
+        const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        let width = 0;
+        let height = 0;
+        let particles = [];
+        let raf = 0;
+        const pointer = { x: -9999, y: -9999 };
+
+        function resize() {
+          const ratio = Math.min(devicePixelRatio || 1, 2);
+          width = canvas.clientWidth;
+          height = canvas.clientHeight;
+          canvas.width = Math.max(1, Math.floor(width * ratio));
+          canvas.height = Math.max(1, Math.floor(height * ratio));
+          context.setTransform(ratio, 0, 0, ratio, 0, 0);
+          const count = Math.min(80, Math.max(28, Math.floor(width / 16)));
+          particles = Array.from({ length: count }, () => ({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.28,
+            vy: (Math.random() - 0.5) * 0.28,
+            r: 1 + Math.random() * 2.2
+          }));
+        }
+
+        function draw() {
+          context.clearRect(0, 0, width, height);
+          context.fillStyle = "rgba(143, 213, 182, 0.52)";
+          context.strokeStyle = "rgba(232, 184, 109, 0.12)";
+
+          particles.forEach((p, index) => {
+            if (!reduceMotion) {
+              p.x += p.vx;
+              p.y += p.vy;
+              if (p.x < -20) p.x = width + 20;
+              if (p.x > width + 20) p.x = -20;
+              if (p.y < -20) p.y = height + 20;
+              if (p.y > height + 20) p.y = -20;
+            }
+
+            const dx = pointer.x - p.x;
+            const dy = pointer.y - p.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < 120 && !reduceMotion) {
+              p.x -= dx * 0.002;
+              p.y -= dy * 0.002;
+            }
+
+            context.beginPath();
+            context.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            context.fill();
+
+            for (let j = index + 1; j < particles.length; j += 1) {
+              const q = particles[j];
+              const gap = Math.hypot(p.x - q.x, p.y - q.y);
+              if (gap < 110) {
+                context.globalAlpha = (1 - gap / 110) * 0.75;
+                context.beginPath();
+                context.moveTo(p.x, p.y);
+                context.lineTo(q.x, q.y);
+                context.stroke();
+              }
+            }
+            context.globalAlpha = 1;
+          });
+
+          raf = requestAnimationFrame(draw);
+        }
+
+        window.addEventListener("resize", resize);
+        window.addEventListener("pointermove", event => {
+          pointer.x = event.clientX;
+          pointer.y = event.clientY;
+        });
+        resize();
+        draw();
+        if (reduceMotion) cancelAnimationFrame(raf);
+      }
+
+      function bindEvents() {
+        document.addEventListener("click", event => {
+          const action = event.target.closest("[data-action]")?.dataset.action;
+          const filter = event.target.closest("[data-filter]")?.dataset.filter;
+          const lightbox = event.target.closest("[data-lightbox]")?.dataset.lightbox;
+          const tab = event.target.closest("[data-tab]")?.dataset.tab;
+
+          if (filter) {
+            state.filter = filter;
+            renderFilters();
+            renderPortfolio();
+            return;
+          }
+
+          if (lightbox !== undefined) {
+            openLightbox(Number(lightbox));
+            return;
+          }
+
+          if (tab) {
+            switchAdminTab(tab);
+            return;
+          }
+
+          if (!action) return;
+          if (action === "toggle-mobile") {
+            const drawer = $("#mobile-drawer");
+            const button = event.target.closest("button");
+            drawer.classList.toggle("open");
+            button.setAttribute("aria-expanded", String(drawer.classList.contains("open")));
+          }
+          if (action === "scroll-top") window.scrollTo({ top: 0, behavior: "smooth" });
+          if (action === "toggle-chat") setChatOpen($("#chat-window").classList.contains("hidden"));
+          if (action === "open-admin") openAdmin();
+          if (action === "close-admin") closeAdmin();
+          if (action === "close-lightbox") closeLightbox();
+          if (action === "prev-lightbox") moveLightbox(-1);
+          if (action === "next-lightbox") moveLightbox(1);
+          if (action === "choose-file") $("#file-input").click();
+          if (action === "choose-profile") $("#profile-input").click();
+          if (action === "remove-profile") saveSettings({ profileImage: "" });
+          if (action === "new-slot") addEmptySlot();
+          if (action === "go-upload") switchAdminTab("upload");
+          if (action === "export-data") exportData();
+          if (action === "import-data") $("#import-input").click();
+          if (action === "clear-data") clearData();
+          if (action === "run-diagnostics") runDiagnostics();
+        });
+
+        document.addEventListener("click", event => {
+          const toggle = event.target.closest("[data-project-toggle]");
+          const deleteButton = event.target.closest("[data-project-delete]");
+          const readButton = event.target.closest("[data-request-read]");
+          const requestDelete = event.target.closest("[data-request-delete]");
+          const contactDelete = event.target.closest("[data-contact-delete]");
+          if (toggle) toggleProject(Number(toggle.dataset.projectToggle));
+          if (deleteButton) deleteProject(Number(deleteButton.dataset.projectDelete));
+          if (readButton) markRequestRead(Number(readButton.dataset.requestRead));
+          if (requestDelete) deleteRequest(Number(requestDelete.dataset.requestDelete));
+          if (contactDelete) deleteContact(Number(contactDelete.dataset.contactDelete));
+        });
+
+        $("#project-form").addEventListener("submit", submitProject);
+        $("#register-form").addEventListener("submit", submitRegister);
+        $("#admin-login").addEventListener("submit", loginAdmin);
+        $("#upload-form").addEventListener("submit", saveUpload);
+        $("#pane-branding").addEventListener("submit", saveBranding);
+        $("#password-form").addEventListener("submit", updatePassword);
+
+        $("#chat-form").addEventListener("submit", event => {
+          event.preventDefault();
+          const input = $("#chat-input");
+          const text = input.value.trim();
+          if (!text) return;
+          appendMessage(text, "user");
+          input.value = "";
+          setTimeout(() => appendMessage(chatReply(text), "bot"), 220);
+        });
+
+        $("#file-input").addEventListener("change", event => {
+          const file = event.target.files?.[0];
+          if (file) handleFile(file, "project");
+        });
+
+        $("#profile-input").addEventListener("change", event => {
+          const file = event.target.files?.[0];
+          if (file) handleFile(file, "profile");
+          event.target.value = "";
+        });
+
+        $("#import-input").addEventListener("change", event => {
+          const file = event.target.files?.[0];
+          if (file) importDataFile(file);
+          event.target.value = "";
+        });
+
+        const uploadZone = $("#upload-zone");
+        ["dragenter", "dragover"].forEach(name => uploadZone.addEventListener(name, event => {
+          event.preventDefault();
+          uploadZone.classList.add("drag");
+        }));
+        ["dragleave", "drop"].forEach(name => uploadZone.addEventListener(name, event => {
+          event.preventDefault();
+          uploadZone.classList.remove("drag");
+        }));
+        uploadZone.addEventListener("drop", event => {
+          const file = event.dataTransfer.files?.[0];
+          if (file) handleFile(file, "project");
+        });
+        uploadZone.addEventListener("keydown", event => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            $("#file-input").click();
+          }
+        });
+
+        $("#admin-overlay").addEventListener("click", event => {
+          if (event.target.id === "admin-overlay") closeAdmin();
+        });
+
+        $("#lightbox").addEventListener("click", event => {
+          if (event.target.id === "lightbox") closeLightbox();
+        });
+
+        document.addEventListener("keydown", event => {
+          if (event.key === "Escape") {
+            closeLightbox();
+            if ($("#admin-overlay").classList.contains("visible")) closeAdmin();
+            $("#mobile-drawer").classList.remove("open");
+          }
+          if ($("#lightbox").classList.contains("visible") && event.key === "ArrowLeft") moveLightbox(-1);
+          if ($("#lightbox").classList.contains("visible") && event.key === "ArrowRight") moveLightbox(1);
+        });
+
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            const id = entry.target.id;
+            $$(".nav-links a").forEach(link => {
+              link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
+            });
+          });
+        }, { threshold: 0.35 });
+        $$("main > section[id]").forEach(section => observer.observe(section));
+      }
+
+      window.addEventListener("error", event => {
+        state.errors.push(`${event.message} at ${event.filename}:${event.lineno}`);
+      });
+
+      document.addEventListener("DOMContentLoaded", () => {
+        migrateLegacyData();
+        ensureInitialData();
+        $("#up-year").value = String(new Date().getFullYear());
+        applySettings();
+        renderAll();
+        bindEvents();
+        initCanvas();
+        runDiagnostics();
+      });
+    })();
+  </script>
+</body>
+</html>
